@@ -1,0 +1,8 @@
+[general]
+name=PelliteroELA
+description=Plugin to run ELA/AAR/AABR/AA scripts converted for QGIS/GDAL
+version=0.1.0
+qgisMinimumVersion=3.0
+author=Damien
+email=you@example.com
+about=Converts ArcPy scripts to QGIS/GDAL and exposes them via a menu
